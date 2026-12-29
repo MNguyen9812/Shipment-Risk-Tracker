@@ -1,0 +1,201 @@
+shipment_id,market,due,drive_hours_left,driver_assigned,status,reason,spare_hours
+SH0085,South,2026-01-05 10:44,13.8,True,Late,Past due time,-15.1
+SH0196,East,2026-01-05 10:41,13.0,True,Late,Past due time,-14.3
+SH0121,North,2026-01-05 10:53,13.1,True,Late,Past due time,-14.2
+SH0080,South,2026-01-05 11:32,12.5,True,Late,Past due time,-13.0
+SH0092,North,2026-01-05 11:15,12.1,True,Late,Past due time,-12.8
+SH0140,North,2026-01-05 12:14,13.0,True,At Risk,Not enough drive time,-12.8
+SH0105,East,2026-01-05 11:16,11.9,True,Late,Past due time,-12.6
+SH0064,West,2026-01-05 10:38,10.6,True,Late,Past due time,-12.0
+SH0137,West,2026-01-05 13:17,13.3,True,At Risk,Not enough drive time,-12.0
+SH0122,East,2026-01-05 10:47,10.6,True,Late,Past due time,-11.8
+SH0090,West,2026-01-05 10:33,9.9,True,Late,Past due time,-11.3
+SH0134,East,2026-01-05 11:26,10.7,True,Late,Past due time,-11.3
+SH0118,North,2026-01-05 10:07,9.3,True,Late,Past due time,-11.2
+SH0135,East,2026-01-05 12:34,11.7,True,At Risk,Not enough drive time,-11.1
+SH0057,West,2026-01-05 09:44,8.7,True,Late,Past due time,-11.0
+SH0058,West,2026-01-05 12:56,11.7,True,At Risk,Not enough drive time,-10.8
+SH0175,West,2026-01-05 14:14,12.5,True,At Risk,Not enough drive time,-10.3
+SH0197,East,2026-01-05 10:41,8.9,True,Late,Past due time,-10.2
+SH0039,East,2026-01-05 12:53,10.7,True,At Risk,Not enough drive time,-9.8
+SH0054,East,2026-01-05 13:49,11.3,True,At Risk,Not enough drive time,-9.5
+SH0014,North,2026-01-05 16:46,13.7,True,At Risk,Not enough drive time,-8.9
+SH0087,West,2026-01-05 13:54,10.8,True,At Risk,Not enough drive time,-8.9
+SH0174,East,2026-01-05 09:47,6.4,False,Late,Past due time,-8.6
+SH0144,South,2026-01-05 16:42,13.2,True,At Risk,Not enough drive time,-8.5
+SH0153,West,2026-01-05 11:01,7.5,True,Late,Past due time,-8.5
+SH0084,East,2026-01-05 09:29,5.3,True,Late,Past due time,-7.8
+SH0131,East,2026-01-05 11:19,7.1,True,Late,Past due time,-7.8
+SH0177,West,2026-01-05 09:55,5.4,True,Late,Past due time,-7.5
+SH0050,East,2026-01-05 11:45,7.1,True,Late,Past due time,-7.3
+SH0004,North,2026-01-05 11:26,6.5,True,Late,Past due time,-7.1
+SH0190,North,2026-01-05 18:29,13.4,True,At Risk,Not enough drive time,-6.9
+SH0076,North,2026-01-05 12:17,6.7,True,At Risk,Not enough drive time,-6.4
+SH0162,North,2026-01-05 17:25,11.6,True,At Risk,Not enough drive time,-6.2
+SH0006,North,2026-01-05 19:42,13.7,True,At Risk,Not enough drive time,-6.0
+SH0053,South,2026-01-05 12:14,6.1,True,At Risk,Not enough drive time,-5.9
+SH0128,North,2026-01-05 10:38,4.5,True,Late,Past due time,-5.9
+SH0159,East,2026-01-05 10:40,4.6,True,Late,Past due time,-5.9
+SH0007,North,2026-01-05 12:35,6.4,True,At Risk,Not enough drive time,-5.8
+SH0171,North,2026-01-05 15:02,8.8,True,At Risk,Not enough drive time,-5.8
+SH0133,South,2026-01-05 19:26,12.9,False,At Risk,No driver assigned,-5.5
+SH0183,South,2026-01-05 12:57,6.1,False,At Risk,No driver assigned,-5.1
+SH0018,North,2026-01-05 11:31,4.5,False,Late,Past due time,-5.0
+SH0044,East,2026-01-05 15:00,8.0,True,At Risk,Not enough drive time,-5.0
+SH0070,North,2026-01-05 10:32,3.5,True,Late,Past due time,-5.0
+SH0033,South,2026-01-05 10:49,3.7,True,Late,Past due time,-4.9
+SH0086,North,2026-01-05 11:49,4.5,True,Late,Past due time,-4.7
+SH0156,East,2026-01-05 11:27,4.1,True,Late,Past due time,-4.6
+SH0042,North,2026-01-05 17:02,9.4,True,At Risk,Not enough drive time,-4.4
+SH0074,East,2026-01-05 15:41,7.8,True,At Risk,Not enough drive time,-4.1
+SH0112,North,2026-01-05 17:05,9.2,True,At Risk,Not enough drive time,-4.1
+SH0015,West,2026-01-05 13:27,5.4,True,At Risk,Not enough drive time,-3.9
+SH0109,North,2026-01-05 13:56,5.4,True,At Risk,Not enough drive time,-3.5
+SH0011,East,2026-01-05 21:34,13.0,True,At Risk,Not enough drive time,-3.4
+SH0176,East,2026-01-05 15:09,6.5,True,At Risk,Not enough drive time,-3.3
+SH0028,South,2026-01-05 13:55,4.7,True,At Risk,Not enough drive time,-2.8
+SH0163,West,2026-01-05 20:28,10.9,True,At Risk,Not enough drive time,-2.4
+SH0013,East,2026-01-05 17:06,7.4,True,At Risk,Not enough drive time,-2.3
+SH0020,North,2026-01-05 19:24,9.7,True,At Risk,Not enough drive time,-2.3
+SH0021,West,2026-01-05 18:35,8.9,False,At Risk,No driver assigned,-2.3
+SH0025,East,2026-01-05 16:31,6.4,True,At Risk,Not enough drive time,-1.9
+SH0170,South,2026-01-05 12:01,1.9,True,At Risk,Not enough drive time,-1.9
+SH0043,South,2026-01-05 16:03,5.8,True,At Risk,Not enough drive time,-1.7
+SH0059,South,2026-01-05 18:27,8.1,False,At Risk,No driver assigned,-1.6
+SH0062,East,2026-01-05 14:41,4.3,True,At Risk,Not enough drive time,-1.6
+SH0029,South,2026-01-05 18:58,8.4,True,At Risk,Not enough drive time,-1.4
+SH0185,East,2026-01-05 21:08,10.3,True,At Risk,Not enough drive time,-1.2
+SH0017,West,2026-01-05 18:27,7.5,False,At Risk,No driver assigned,-1.0
+SH0141,West,2026-01-05 16:49,5.8,True,At Risk,Not enough drive time,-1.0
+SH0093,West,2026-01-05 12:17,1.2,True,At Risk,Not enough drive time,-0.9
+SH0101,East,2026-01-05 23:44,12.6,True,At Risk,Not enough drive time,-0.9
+SH0024,West,2026-01-05 23:50,12.5,True,At Risk,Not enough drive time,-0.7
+SH0027,West,2026-01-05 15:15,4.0,True,At Risk,Not enough drive time,-0.7
+SH0068,North,2026-01-05 21:47,10.4,True,At Risk,Not enough drive time,-0.6
+SH0100,West,2026-01-05 21:04,9.6,True,At Risk,Not enough drive time,-0.5
+SH0047,North,2026-01-05 22:18,10.5,True,At Risk,Not enough drive time,-0.2
+SH0117,South,2026-01-06 00:46,12.6,True,At Risk,Tight delivery window,0.2
+SH0032,West,2026-01-05 19:38,7.3,False,At Risk,No driver assigned,0.3
+SH0096,South,2026-01-05 17:25,5.0,True,At Risk,Tight delivery window,0.4
+SH0113,West,2026-01-05 23:17,10.8,True,At Risk,Tight delivery window,0.5
+SH0003,West,2026-01-05 14:47,2.1,False,At Risk,No driver assigned,0.7
+SH0051,North,2026-01-06 01:50,12.7,True,At Risk,Tight delivery window,1.1
+SH0157,West,2026-01-05 14:27,1.3,True,At Risk,Tight delivery window,1.2
+SH0073,West,2026-01-05 21:12,7.9,True,At Risk,Tight delivery window,1.3
+SH0165,South,2026-01-05 15:42,2.4,True,At Risk,Tight delivery window,1.3
+SH0082,East,2026-01-05 19:54,6.5,True,At Risk,Tight delivery window,1.4
+SH0160,South,2026-01-05 22:35,9.2,True,At Risk,Tight delivery window,1.4
+SH0094,South,2026-01-05 16:13,2.7,True,At Risk,Tight delivery window,1.5
+SH0104,West,2026-01-06 01:53,12.4,True,At Risk,Tight delivery window,1.5
+SH0030,North,2026-01-05 22:55,9.0,True,At Risk,Tight delivery window,1.9
+SH0088,West,2026-01-06 03:15,13.3,True,At Risk,Tight delivery window,2.0
+SH0008,North,2026-01-06 00:07,9.9,True,On Track,,2.2
+SH0067,South,2026-01-06 01:25,11.1,True,On Track,,2.3
+SH0045,South,2026-01-06 01:33,11.2,True,On Track,,2.4
+SH0071,North,2026-01-05 22:42,8.3,True,On Track,,2.4
+SH0199,East,2026-01-06 03:37,13.0,False,At Risk,No driver assigned,2.6
+SH0001,North,2026-01-05 17:44,3.0,False,At Risk,No driver assigned,2.7
+SH0069,North,2026-01-05 22:59,8.2,True,On Track,,2.8
+SH0091,North,2026-01-05 16:15,1.2,True,On Track,,3.1
+SH0149,South,2026-01-05 16:43,1.6,True,On Track,,3.1
+SH0052,North,2026-01-06 02:37,11.4,True,On Track,,3.2
+SH0026,North,2026-01-05 19:16,4.0,True,On Track,,3.3
+SH0150,East,2026-01-05 20:12,4.7,True,On Track,,3.5
+SH0145,East,2026-01-05 20:46,5.1,True,On Track,,3.7
+SH0154,West,2026-01-05 21:13,5.3,True,On Track,,3.9
+SH0200,North,2026-01-06 05:24,12.9,False,At Risk,No driver assigned,4.5
+SH0107,East,2026-01-05 21:02,4.4,True,On Track,,4.6
+SH0127,South,2026-01-06 02:35,10.0,False,At Risk,No driver assigned,4.6
+SH0103,South,2026-01-05 18:23,1.7,False,At Risk,No driver assigned,4.7
+SH0077,East,2026-01-05 20:33,3.8,True,On Track,,4.8
+SH0193,East,2026-01-05 23:37,6.8,True,On Track,,4.8
+SH0005,North,2026-01-06 02:01,8.6,True,On Track,,5.4
+SH0132,West,2026-01-06 07:08,13.6,True,On Track,,5.5
+SH0002,North,2026-01-05 23:28,5.8,True,On Track,,5.7
+SH0072,South,2026-01-06 01:32,7.6,True,On Track,,5.9
+SH0152,South,2026-01-06 00:02,6.1,True,On Track,,5.9
+SH0169,West,2026-01-06 01:54,7.9,True,On Track,,6.0
+SH0037,North,2026-01-06 01:15,7.2,True,On Track,,6.1
+SH0010,West,2026-01-06 01:42,7.5,True,On Track,,6.2
+SH0048,East,2026-01-05 21:45,3.5,True,On Track,,6.3
+SH0019,West,2026-01-06 03:56,9.4,True,On Track,,6.5
+SH0189,North,2026-01-05 20:56,2.4,True,On Track,,6.5
+SH0178,East,2026-01-05 19:42,1.1,True,On Track,,6.6
+SH0184,North,2026-01-06 01:05,6.4,True,On Track,,6.7
+SH0187,West,2026-01-06 02:36,7.8,False,At Risk,No driver assigned,6.8
+SH0179,South,2026-01-05 22:37,3.7,True,On Track,,6.9
+SH0110,North,2026-01-05 22:34,3.6,True,On Track,,7.0
+SH0031,West,2026-01-06 08:30,13.4,True,On Track,,7.1
+SH0130,South,2026-01-05 21:35,2.5,True,On Track,,7.1
+SH0146,West,2026-01-05 20:32,1.4,True,On Track,,7.1
+SH0192,West,2026-01-05 20:40,1.6,True,On Track,,7.1
+SH0079,South,2026-01-06 08:50,13.6,True,On Track,,7.2
+SH0097,East,2026-01-05 22:30,3.3,True,On Track,,7.2
+SH0119,North,2026-01-05 21:11,1.7,True,On Track,,7.5
+SH0124,West,2026-01-06 02:32,7.0,False,At Risk,No driver assigned,7.5
+SH0108,East,2026-01-05 23:46,4.2,True,On Track,,7.6
+SH0155,South,2026-01-05 23:47,4.2,True,On Track,,7.6
+SH0195,West,2026-01-06 01:53,6.3,False,At Risk,No driver assigned,7.6
+SH0040,South,2026-01-06 03:41,7.7,True,On Track,,8.0
+SH0120,North,2026-01-06 03:22,7.4,True,On Track,,8.0
+SH0060,North,2026-01-06 06:34,10.4,True,On Track,,8.2
+SH0164,West,2026-01-05 22:13,2.0,True,On Track,,8.2
+SH0012,South,2026-01-06 06:26,10.1,True,On Track,,8.3
+SH0041,North,2026-01-05 23:15,2.9,True,On Track,,8.4
+SH0099,West,2026-01-05 23:52,3.5,True,On Track,,8.4
+SH0009,North,2026-01-06 02:15,5.8,True,On Track,,8.5
+SH0046,South,2026-01-06 07:05,10.6,True,On Track,,8.5
+SH0049,East,2026-01-06 10:17,13.8,True,On Track,,8.5
+SH0188,East,2026-01-06 02:56,5.9,True,On Track,,9.0
+SH0114,East,2026-01-06 04:27,7.4,True,On Track,,9.1
+SH0066,West,2026-01-05 23:08,1.2,True,On Track,,9.9
+SH0148,South,2026-01-06 04:46,6.9,True,On Track,,9.9
+SH0138,West,2026-01-06 04:38,6.4,True,On Track,,10.2
+SH0129,East,2026-01-06 03:14,4.8,True,On Track,,10.4
+SH0036,East,2026-01-06 01:34,2.9,True,On Track,,10.7
+SH0186,East,2026-01-06 11:55,13.1,True,On Track,,10.8
+SH0034,South,2026-01-06 01:13,2.3,True,On Track,,10.9
+SH0065,South,2026-01-06 07:00,7.7,True,On Track,,11.3
+SH0191,East,2026-01-06 05:29,5.9,True,On Track,,11.6
+SH0136,West,2026-01-06 03:59,4.0,True,On Track,,12.0
+SH0055,West,2026-01-06 10:32,10.4,True,On Track,,12.1
+SH0056,South,2026-01-06 10:33,10.4,True,On Track,,12.2
+SH0063,West,2026-01-06 05:37,5.2,True,On Track,,12.4
+SH0126,South,2026-01-06 02:21,2.0,True,On Track,,12.4
+SH0168,East,2026-01-06 09:50,9.4,True,On Track,,12.4
+SH0115,West,2026-01-06 02:22,1.6,True,On Track,,12.8
+SH0089,East,2026-01-06 09:49,8.4,True,On Track,,13.4
+SH0158,East,2026-01-06 05:08,3.7,True,On Track,,13.4
+SH0035,North,2026-01-06 10:37,9.0,True,On Track,,13.6
+SH0173,South,2026-01-06 08:51,7.2,True,On Track,,13.7
+SH0182,North,2026-01-06 09:12,7.3,True,On Track,,13.9
+SH0198,East,2026-01-06 10:51,9.0,True,On Track,,13.9
+SH0106,South,2026-01-06 03:42,1.6,True,On Track,,14.1
+SH0023,South,2026-01-06 09:45,7.5,True,On Track,,14.3
+SH0147,North,2026-01-06 10:23,8.1,False,At Risk,No driver assigned,14.3
+SH0022,South,2026-01-06 05:44,2.7,True,On Track,,15.0
+SH0180,South,2026-01-06 07:08,4.0,True,On Track,,15.1
+SH0083,West,2026-01-06 04:29,1.3,True,On Track,,15.2
+SH0161,West,2026-01-06 09:12,6.0,True,On Track,,15.2
+SH0143,North,2026-01-06 08:03,4.6,True,On Track,,15.5
+SH0061,South,2026-01-06 10:12,6.6,True,On Track,,15.6
+SH0123,South,2026-01-06 07:50,4.1,True,On Track,,15.7
+SH0116,North,2026-01-06 06:55,2.8,True,On Track,,16.1
+SH0111,North,2026-01-06 07:03,2.9,True,On Track,,16.2
+SH0081,West,2026-01-06 07:28,3.1,True,On Track,,16.4
+SH0038,West,2026-01-06 11:48,7.1,True,On Track,,16.7
+SH0125,North,2026-01-06 09:34,4.7,True,On Track,,16.9
+SH0167,South,2026-01-06 05:58,1.0,True,On Track,,17.0
+SH0075,West,2026-01-06 09:06,3.6,True,On Track,,17.5
+SH0102,South,2026-01-06 11:31,5.5,True,On Track,,18.0
+SH0078,East,2026-01-06 09:13,3.0,True,On Track,,18.2
+SH0142,West,2026-01-06 08:29,2.0,True,On Track,,18.5
+SH0181,West,2026-01-06 09:00,2.4,True,On Track,,18.6
+SH0139,East,2026-01-06 07:41,1.0,True,On Track,,18.7
+SH0095,South,2026-01-06 11:10,4.4,True,On Track,,18.8
+SH0151,South,2026-01-06 11:21,4.4,True,On Track,,19.0
+SH0172,East,2026-01-06 11:54,4.6,True,On Track,,19.3
+SH0194,West,2026-01-06 09:13,1.4,True,On Track,,19.8
+SH0166,West,2026-01-06 11:14,2.4,True,On Track,,20.8
+SH0016,East,2026-01-06 10:58,2.0,True,On Track,,21.0
+SH0098,North,2026-01-06 11:51,1.5,True,On Track,,22.4
